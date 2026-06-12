@@ -1,0 +1,29 @@
+.biographie {
+    font-size: 90px;
+}
+
+body {
+    background-image: url("https://i.pinimg.com/736x/e7/bc/02/e7bc02962a706dbe2dda6234b4ee3fbf.jpg");
+    background-size: cover;
+}
+
+h1 {
+    font-size: 100px;
+    text-decoration: underline;
+    color:aliceblue;
+}
+
+img {
+    width: 300px;
+    height: auto;
+}
+
+h2 {
+    font-size: 80px;
+    color:crimson; 
+}
+
+.nukerayan {
+    width: 500px;
+    height: auto;
+}
